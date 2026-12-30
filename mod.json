@@ -1,0 +1,17 @@
+{
+	"geode": "6.2.0",
+	"gd": {
+		"win": "2.2091",
+		"android": "2.2091",
+		"mac": "2.2091",
+		"ios": "2.2091"
+	},
+	"id": "c3dgd.challenge-wheel",
+	"name": "Sibling Challenge Wheel",
+	"version": "v1.0.0",
+	"developer": "C3DGD",
+	"description": "Private Geometry Dash Challenge Wheel for Co-op and Opps modes, spin history, attempt/best % tracking, and auto-updates.",
+	"dependencies": {
+		"geode.node-ids": ">=v1.23.3"
+	}
+}
